@@ -1,16 +1,28 @@
-## Hi there 👋
+class JavierAlvarez:
+    def __init__(self):
+        self.location = "Puebla, México"
+        self.role = "Backend | Infra dev"
+        self.education = "Computer Science @ BUAP"
 
-<!--
-**JAVIALV22/JAVIALV22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+        self.stack = {
+            "languages": ["Python", "C++", "C", "Java", "JavaScript"],
+            "backend":  ["Django", "Django Ninja", "FastAPI"],
+            "data":     ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],
+            "infra":    ["Nginx", "Gunicorn", "GitHub Actions"],
+            "mobile":   ["Flutter", "ML Kit"],
+            "env":      ["Arch Linux", "Neovim"],
+        }
 
-Here are some ideas to get you started:
+        self.work = [
+    {
+        "place": "Cultural Institution, Puebla MX",
+        "desc":  "Co-developed SRM-CCLV, a records and reporting management system, "
+                  "and refactored the frontend for an HR portal consuming a REST API",
+    },
+]
+        ]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+        self.contact = {
+            "email": "alvarezbonilla93@gmail.com",
+            "linkedin": "linkedin.com/in/javier-alvarez-bonilla-aa2ba73bb",
+        }
