@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Javier%20Alvarez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Infra%20dev&descAlignY=60&descSize=20" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+%40+BUAP;Django+%7C+FastAPI+%7C+PostgreSQL;Arch+Linux+%2B+Neovim;Puebla%2C+M%C3%A9xico" />
+
+</div>
+
 ```python
 class JavierAlvarez:
     def __init__(self):
@@ -27,3 +35,5 @@ class JavierAlvarez:
             "linkedin": "linkedin.com/in/javier-alvarez-bonilla-aa2ba73bb",
         }
 ```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
