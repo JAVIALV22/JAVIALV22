@@ -36,4 +36,17 @@ class JavierAlvarez:
         }
 ```
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,django,fastapi,postgres,mysql,sqlite,mongodb,nginx,githubactions,flutter,arch,neovim&theme=dark" />
+
+</div>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0f2027&title_color=36BCF7&text_color=ffffff&icon_color=36BCF7" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0f2027&title_color=36BCF7&text_color=ffffff" />
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
