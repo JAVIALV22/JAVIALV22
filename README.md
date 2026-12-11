@@ -35,5 +35,3 @@ class JavierAlvarez:
             "linkedin": "linkedin.com/in/javier-alvarez-bonilla-aa2ba73bb",
         }
 ```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
